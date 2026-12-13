@@ -1,51 +1,6 @@
-import { Button } from "./ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
-import { Badge } from "./ui/badge";
+import { ArrowRight, Check } from "lucide-react";
 
 export function PricingSection() {
-  return (
-    <section id="pricing" className="py-20 bg-gray-50">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h1 className="mb-4">Simple & Transparent Pricing</h1>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
-            Choose the plan that works best for your business needs.
-          </p>
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-          <Card>
-            <CardHeader>
-              <CardTitle>Monthly Plan</CardTitle>
-              <div className="flex items-baseline gap-2">
-                <span className="text-3xl font-bold">$22</span>
-                <span className="text-muted-foreground">/month</span>
-              </div>
-            </CardHeader>
-            <CardContent>
-              <p>Flexible month-to-month access</p>
-              <p>Perfect for testing or small campaigns</p>
-            </CardContent>
-          </Card>
-
-          <Card className="border-green-200 relative">
-            <Badge className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-green-600">
-              Save 5%
-            </Badge>
-            <CardHeader>
-              <CardTitle>Yearly Plan</CardTitle>
-              <div className="flex items-baseline gap-2">
-                <span className="text-3xl font-bold">$251</span>
-                <span className="text-muted-foreground">/year</span>
-              </div>
-            </CardHeader>
-            <CardContent>
-              <p>Best value for long-term automation</p>
-              <p>Includes priority support & updates</p>
-            </CardContent>
-          </Card>
-        </div>
-      </div>
-    </section>
-  );
+  const points = ["A solution scoped around your business", "Guidance with WhatsApp onboarding", "Automation and integration planning", "Support options discussed before delivery"];
+  return <section id="pricing" className="bg-gray-50 py-20"><div className="container mx-auto max-w-4xl px-4 text-center"><h2 className="mb-4 text-3xl font-bold">A solution shaped around your needs</h2><p className="mx-auto mb-8 max-w-2xl text-muted-foreground">Every business has different messaging volumes, workflows and integration requirements. Talk to us for a proposal based on your use case.</p><div className="mx-auto max-w-2xl rounded-2xl border bg-white p-8 text-left shadow-sm"><h3 className="mb-5 text-xl font-semibold">What we can scope together</h3><div className="grid gap-3 sm:grid-cols-2">{points.map(point => <div key={point} className="flex gap-2 text-sm"><Check className="h-5 w-5 shrink-0 text-green-600" />{point}</div>)}</div><a href="#contact" className="mt-8 inline-flex h-11 items-center gap-2 rounded-md bg-primary px-5 font-medium text-primary-foreground hover:bg-primary/90">Request a consultation <ArrowRight className="h-4 w-4" /></a></div></div></section>;
 }

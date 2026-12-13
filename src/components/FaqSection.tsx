@@ -1,60 +1,13 @@
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "./ui/accordion";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "./ui/accordion";
 
 export function FaqSection() {
   const faqs = [
-    {
-      question: "How do I start using msgcraft?",
-      answer:
-        "Simply sign up for an account, scan the QR code to connect your WhatsApp number, and start sending messages through our REST API.",
-    },
-    {
-      question: "Can I use it for multiple WhatsApp numbers?",
-      answer:
-        "Yes, you can connect multiple WhatsApp numbers to your account and manage them separately through our API.",
-    },
-    {
-      question: "Is it secure?",
-      answer:
-        "Absolutely. We use industry-standard encryption and security protocols to protect your data and messages.",
-    },
-    {
-      question: "Does it support multimedia files?",
-      answer:
-        "Yes, you can send images, videos, audio files, and documents through our API.",
-    },
-    {
-      question: "Do I need technical knowledge?",
-      answer:
-        "Basic programming knowledge is helpful, but we provide comprehensive documentation and code examples in multiple languages to get you started quickly.",
-    },
+    { question: "What is the WhatsApp Business Platform?", answer: "It is Meta's business messaging platform that enables businesses to communicate with customers through approved integrations, automation and connected software." },
+    { question: "Can I keep using the WhatsApp Business App on my phone while using the API?", answer: "For eligible businesses and supported onboarding flows, Meta's WhatsApp Coexistence feature can allow the same phone number to be used with the WhatsApp Business App and the WhatsApp Business Platform. Availability, eligibility and feature behaviour depend on Meta's current requirements and the onboarding method." },
+    { question: "Do I need to stop using WhatsApp on my mobile?", answer: "Not necessarily. With eligible WhatsApp Coexistence onboarding, you can continue using the WhatsApp Business App on your mobile while also connecting the number to the platform for supported API workflows." },
+    { question: "Can you connect WhatsApp with my CRM?", answer: "We can assess your CRM and integration requirements and propose an approach based on the systems and APIs available." },
+    { question: "Can you build chatbots and automated workflows?", answer: "Yes. We can help plan and implement automated customer journeys, routing, notifications and integrations, subject to WhatsApp policies and platform capabilities." },
+    { question: "Is WhatsApp Coexistence available for every number?", answer: "No. Coexistence is subject to Meta's eligibility rules, supported countries, account setup and onboarding flow. We will check your situation before recommending this option." },
   ];
-
-  return (
-    <section id="faq" className="py-20 bg-gray-50">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h1 className="mb-4">Frequently Asked Questions</h1>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
-            Find answers to common questions about msgcraft.
-          </p>
-        </div>
-
-        <div className="max-w-3xl mx-auto">
-          <Accordion type="single" collapsible className="w-full">
-            {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`}>
-                <AccordionTrigger>{faq.question}</AccordionTrigger>
-                <AccordionContent>{faq.answer}</AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
-        </div>
-      </div>
-    </section>
-  );
+  return <section id="faq" className="bg-gray-50 py-20"><div className="container mx-auto px-4"><div className="mb-14 text-center"><h2 className="mb-4 text-3xl font-bold">Frequently asked questions</h2><p className="mx-auto max-w-2xl text-muted-foreground">A few things businesses commonly ask before getting started.</p></div><div className="mx-auto max-w-3xl"><Accordion type="single" collapsible className="w-full">{faqs.map((faq, i) => <AccordionItem key={faq.question} value={`faq-${i}`}><AccordionTrigger>{faq.question}</AccordionTrigger><AccordionContent>{faq.answer}</AccordionContent></AccordionItem>)}</Accordion></div></div></section>;
 }

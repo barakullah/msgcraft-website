@@ -1,52 +1,9 @@
-import { Button } from "./ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
 import { Input } from "./ui/input";
 import { Textarea } from "./ui/textarea";
 import { Label } from "./ui/label";
+import { Button } from "./ui/button";
 
 export function ContactSection() {
-  return (
-    <section id="contact" className="py-20">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h1 className="mb-4">Let's Stay Connected</h1>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
-            Have questions? Get in touch with our support team.
-          </p>
-        </div>
-
-        <div className="grid lg:grid-cols-2 gap-12 max-w-4xl mx-auto">
-          <Card>
-            <CardHeader>
-              <CardTitle>Contact Form</CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              <div>
-                <Label htmlFor="name">Name</Label>
-                <Input id="name" placeholder="Your name" />
-              </div>
-              <div>
-                <Label htmlFor="email">Email</Label>
-                <Input id="email" type="email" placeholder="your@email.com" />
-              </div>
-              <div>
-                <Label htmlFor="message">Message</Label>
-                <Textarea id="message" placeholder="How can we help you?" />
-              </div>
-              <Button className="w-full">Send Message</Button>
-            </CardContent>
-          </Card>
-
-          <div className="space-y-8">
-            <Card>
-              <CardContent className="p-6">
-                <h3 className="mb-2">Support Email</h3>
-                <p className="text-muted-foreground">support@msgcraft.com</p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
+  return <section id="contact" className="py-20"><div className="container mx-auto px-4"><div className="mb-14 text-center"><h2 className="mb-4 text-3xl font-bold">Let's discuss your WhatsApp automation project</h2><p className="mx-auto max-w-2xl text-muted-foreground">Tell us what you want to achieve. Our team can help you explore the right setup for your business.</p></div><div className="mx-auto grid max-w-4xl gap-10 lg:grid-cols-2"><Card><CardHeader><CardTitle>Send an enquiry</CardTitle></CardHeader><CardContent className="space-y-4"><div><Label htmlFor="name">Name</Label><Input id="name" placeholder="Your name" /></div><div><Label htmlFor="email">Work email</Label><Input id="email" type="email" placeholder="you@company.com" /></div><div><Label htmlFor="company">Company</Label><Input id="company" placeholder="Your company name" /></div><div><Label htmlFor="message">What would you like to automate?</Label><Textarea id="message" placeholder="Tell us about your workflow or integration requirements" /></div><Button className="w-full" disabled>Contact form coming soon</Button><p className="text-xs text-muted-foreground">The enquiry form will be connected before the website goes live.</p></CardContent></Card><div className="space-y-5"><div className="rounded-xl border p-6"><h3 className="mb-2 font-semibold">WhatsApp Coexistence</h3><p className="text-sm text-muted-foreground">Want to keep using WhatsApp Business on your phone while connecting the same number to supported API workflows? Ask us about Meta's Coexistence option and eligibility.</p></div><div className="rounded-xl border p-6"><h3 className="mb-2 font-semibold">Contact information</h3><p className="mb-2 text-sm text-muted-foreground">For service enquiries and support, email us at:</p><a className="text-sm font-medium text-green-700 underline underline-offset-4" href="mailto:support@axinitesolution.ae">support@axinitesolution.ae</a></div><div className="rounded-xl border p-6"><h3 className="mb-2 font-semibold">Company details</h3><p className="text-sm font-semibold">Axinite Solutions FZE LLC</p><p className="mt-2 text-sm text-muted-foreground">Business Centre, Sharjah Publishing City Free Zone,<br />Sharjah, United Arab Emirates</p><p className="mt-3 text-xs text-muted-foreground">Trade licence no. 4430623.01</p></div></div></div></div></section>;
 }
