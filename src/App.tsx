@@ -4,33 +4,13 @@ import { HowItWorksSection } from "./components/HowItWorksSection";
 import { DeveloperApiSection } from "./components/DeveloperApiSection";
 import { UseCasesSection } from "./components/UseCasesSection";
 import { PricingSection } from "./components/PricingSection";
-import { TutorialsSection } from "./components/TutorialsSection";
 import { FaqSection } from "./components/FaqSection";
 import { ContactSection } from "./components/ContactSection";
 
-export default function App() {
-  return (
-    <div className="min-h-screen bg-background">
-      <Header />
-      <main>
-        <HeroSection />
-        <HowItWorksSection />
-        <DeveloperApiSection />
-        <UseCasesSection />
-        <PricingSection />
-        <TutorialsSection />
-        <FaqSection />
-        <ContactSection />
-      </main>
+function CoexistenceSection() {
+  return <section id="coexistence" className="py-20"><div className="container mx-auto grid max-w-6xl items-center gap-10 px-4 md:grid-cols-2"><div><div className="mb-4 inline-flex rounded-full bg-green-50 px-3 py-1 text-sm font-medium text-green-700">A key capability</div><h2 className="mb-5 text-3xl font-bold">Keep WhatsApp on your phone. Add supported API automation.</h2><p className="mb-5 text-muted-foreground">With Meta's WhatsApp Coexistence feature, eligible businesses may be able to use the same phone number in the WhatsApp Business App and the WhatsApp Business Platform at the same time.</p><p className="text-muted-foreground">That means your team can continue handling conversations in the mobile app while also using supported API-powered workflows and integrations. Availability and functionality depend on Meta's eligibility rules and onboarding requirements.</p></div><div className="rounded-2xl border bg-gradient-to-br from-green-50 to-white p-8"><div className="grid gap-4 sm:grid-cols-2"><div className="rounded-xl border bg-white p-5 shadow-sm"><div className="mb-3 text-2xl">📱</div><h3 className="mb-2 font-semibold">WhatsApp Business App</h3><p className="text-sm text-muted-foreground">Continue using the mobile app for day-to-day conversations, where supported.</p></div><div className="rounded-xl border bg-white p-5 shadow-sm"><div className="mb-3 text-2xl">⚙️</div><h3 className="mb-2 font-semibold">Business Platform API</h3><p className="text-sm text-muted-foreground">Connect approved automation, integrations and business workflows.</p></div></div><p className="mt-5 text-center text-xs text-muted-foreground">Subject to Meta availability, account eligibility and supported onboarding.</p></div></div></section>;
+}
 
-      <footer className="bg-gray-900 text-white py-8">
-        <div className="container mx-auto px-4 text-center">
-          <div className="flex items-center justify-center space-x-2 mb-4">
-            <span className="text-xl font-bold">Msgcraft</span>
-          </div>
-          <p className="text-gray-400">© 2025 msgcraft. All rights reserved.</p>
-        </div>
-      </footer>
-    </div>
-  );
+export default function App() {
+  return <div className="min-h-screen bg-background"><Header /><main><HeroSection /><HowItWorksSection /><CoexistenceSection /><DeveloperApiSection /><UseCasesSection /><PricingSection /><FaqSection /><ContactSection /></main><footer className="bg-gray-950 py-8 text-white"><div className="container mx-auto px-4 text-center"><div className="mb-3 text-xl font-bold tracking-tight">AXINITE<span className="text-green-500">.</span></div><p className="text-sm text-gray-400">WhatsApp automation & software solutions</p><p className="mt-3 text-xs text-gray-400">Operated by Axinite Solutions FZE LLC</p><p className="mt-1 text-xs text-gray-500">Business Centre, Sharjah Publishing City Free Zone, Sharjah, United Arab Emirates</p><p className="mt-1 text-xs text-gray-500">Trade licence no. 4430623.01 · <a className="underline underline-offset-2 hover:text-white" href="mailto:support@axinitesolution.ae">support@axinitesolution.ae</a></p><p className="mt-4 text-xs text-gray-500">© {new Date().getFullYear()} Axinite Solutions FZE LLC. All rights reserved. · <a className="underline underline-offset-2 hover:text-white" href="/privacy-policy">Privacy Policy</a></p></div></footer></div>;
 }
