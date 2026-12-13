@@ -52,6 +52,12 @@ export default defineConfig({
   build: {
     target: "esnext",
     outDir: "build",
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, "index.html"),
+        privacyPolicy: path.resolve(__dirname, "privacy-policy/index.html"),
+      },
+    },
   },
   server: {
     port: 3000,

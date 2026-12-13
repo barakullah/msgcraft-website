@@ -46,6 +46,11 @@ export function PrivacyPolicy() {
           </section>
 
           <section>
+            <h2 className="mb-3 text-xl font-semibold">Cookies and analytics</h2>
+            <p className="text-muted-foreground">Our website does not use cookies, analytics or third-party tracking scripts. We do not build advertising profiles from your visit.</p>
+          </section>
+
+          <section>
             <h2 className="mb-3 text-xl font-semibold">Data retention</h2>
             <p className="text-muted-foreground">We retain data for as long as needed to provide our services and to meet legal, accounting or reporting obligations, after which it is deleted or anonymised.</p>
           </section>
@@ -56,7 +61,7 @@ export function PrivacyPolicy() {
           </section>
 
           <section>
-            <h2 className="mb-3 text-xl font-semibold">Your rights</h2>
+            <h2 className="mb-3 text-xl font-semibold">Your rights and data deletion requests</h2>
             <p className="text-muted-foreground">You may request access to, correction of, or deletion of your personal data by contacting us at the email below. We will respond within a reasonable time.</p>
           </section>
 
